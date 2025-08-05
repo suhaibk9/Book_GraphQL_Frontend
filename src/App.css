@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1f2937, #374151);
+  color: #e5e7eb;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: rgba(31, 41, 55, 0.8);
+  backdrop-filter: blur(8px);
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2dd4bf;
+  margin-bottom: 1.5rem;
+}
+
+.item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: rgba(17, 24, 39, 0.5);
+  border: 1px solid #4b5563;
+  border-radius: 0.5rem;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover {
+  border-color: #2dd4bf;
+}
+
+.item-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.item-detail {
+  font-size: 1rem;
+  color: #d1d5db;
+  margin: 0.25rem 0 0;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.125rem;
+  color: #9ca3af;
+  animation: pulse 1.5s infinite;
+}
+
+.error {
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #f87171;
+}
+
+.success {
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #34d399;
+}
+
+.input-year,
+.input-select,
+.input-text {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  background: rgba(17, 24, 39, 0.7);
+  border: 1px solid #4b5563;
+  border-radius: 0.5rem;
+  color: #e5e7eb;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input-year:focus,
+.input-select:focus,
+.input-text:focus {
+  border-color: #2dd4bf;
+}
+
+.input-year::placeholder,
+.input-select option:disabled,
+.input-text::placeholder {
+  color: #9ca3af;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #2dd4bf;
+  border: none;
+  border-radius: 0.5rem;
+  color: #1f2937;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #26a69a;
+}
+
+.submit-button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
